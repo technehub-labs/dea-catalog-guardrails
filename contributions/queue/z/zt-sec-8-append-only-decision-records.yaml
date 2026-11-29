@@ -1,0 +1,26 @@
+status: queued
+submitted_by: Emmanuel A. Otchere
+submitted: '2026-11-29'
+source_bank: zero-taf-spec-v0.1.0.yaml
+source_ref: 'ZT-SEC-8'
+name: ZT-SEC-8 — Append-only, mandate-bound decision records
+slug: zt-sec-8-append-only-decision-records
+description: >-
+  Every AI-agent decision produces an append-only, hash-chained,
+  tamper-evident record bound to the hash of the mandate that authorised it;
+  records are never edited or deleted, only corrected by appended corrections.
+enforcement: platform-enforced
+domain: security-architecture
+evidence:
+  sources:
+  - kind: published-document
+    reference: https://github.com/Zero-TAF/ztaf-spec/blob/main/docs/zt-normative-trust-clauses-specification-scope.md (ZT-SEC-8)
+  rationale: >-
+    Published normative clause of the Zero-Trust Agent Framework specification
+    v0.1.0; the enforcement value is provisional (candidate-state), subject to
+    canonical-admission review.
+tags:
+- zero-taf
+- agentic-ai
+- audit
+- tamper-evidence

@@ -1,0 +1,27 @@
+status: queued
+submitted_by: Emmanuel A. Otchere
+submitted: '2026-11-29'
+source_bank: zero-taf-spec-v0.1.0.yaml
+source_ref: 'ZT-SEC-1'
+name: ZT-SEC-1 — Decision point outside the model context
+slug: zt-sec-1-outside-model-decision-point
+description: >-
+  The decision point that authorises an AI agent's actions runs outside the
+  model context: the agent cannot influence the outcome of the check that
+  governs it, policy inputs exclude model-generated content as authority, and
+  decisions are deterministic for identical inputs.
+enforcement: platform-enforced
+domain: security-architecture
+evidence:
+  sources:
+  - kind: published-document
+    reference: https://github.com/Zero-TAF/ztaf-spec/blob/main/docs/zt-normative-trust-clauses-specification-scope.md (ZT-SEC-1)
+  rationale: >-
+    Published normative clause of the Zero-Trust Agent Framework specification
+    v0.1.0; the enforcement value is provisional (candidate-state), subject to
+    canonical-admission review.
+tags:
+- zero-taf
+- agentic-ai
+- decision-point
+- trust-boundary
