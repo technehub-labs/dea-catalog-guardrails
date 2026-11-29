@@ -1,0 +1,33 @@
+# Source bank: Zero-Trust Agent Framework (Zero-TAF) specification v0.1.0
+# Bank for the Zero-TAF trust-clause candidate submissions (CR-GRD-CAT-07).
+# The source of record is the published normative specification repository;
+# this bank inventories the clause records the candidates cite.
+
+bank: zero-taf-spec-v0.1.0.yaml
+source: "Zero-Trust Agent Framework normative specification v0.1.0 (trust clauses ZT-SEC-1..16)"
+url: "https://github.com/Zero-TAF/ztaf-spec"
+published: '2026-11-23'
+retrieved: '2026-11-29'
+publisher: Zero-TAF programme (github.com/Zero-TAF)
+records:
+- {ref: 'ZT-SEC-1', name: 'Decision point outside the model context'}
+- {ref: 'ZT-SEC-2', name: 'No self-authorisation'}
+- {ref: 'ZT-SEC-3', name: 'No standing authority'}
+- {ref: 'ZT-SEC-4', name: 'Authorise against a verified mandate chain'}
+- {ref: 'ZT-SEC-5', name: 'Fail-closed enforcement'}
+- {ref: 'ZT-SEC-6', name: 'Strict attenuation'}
+- {ref: 'ZT-SEC-7', name: 'Revocation propagates down-chain'}
+- {ref: 'ZT-SEC-8', name: 'Append-only, mandate-bound decision records'}
+- {ref: 'ZT-SEC-9', name: 'Approver rules on a case, not a mystery'}
+- {ref: 'ZT-SEC-10', name: 'Declared egress, deny-by-default'}
+- {ref: 'ZT-SEC-11', name: 'Containment holds under full model compromise'}
+- {ref: 'ZT-SEC-12', name: 'Behavioural verification where the grade requires it'}
+- {ref: 'ZT-SEC-13', name: 'Per-action grade-sufficiency check'}
+- {ref: 'ZT-SEC-14', name: 'Independently verifiable evidence'}
+- {ref: 'ZT-SEC-15', name: 'The governed runtime is itself governed'}
+- {ref: 'ZT-SEC-16', name: 'Deterministic decisions'}
+bank_note: >-
+  Six of the sixteen clauses are submitted as candidate Guardrail records in
+  CR-GRD-CAT-07 (the ones most directly expressible as enforceable
+  constraints on technology and solution choices); the full clause set is
+  inventoried here for provenance.

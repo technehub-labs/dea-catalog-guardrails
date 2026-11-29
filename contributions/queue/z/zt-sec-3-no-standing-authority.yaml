@@ -1,0 +1,27 @@
+status: queued
+submitted_by: Emmanuel A. Otchere
+submitted: '2026-11-29'
+source_bank: zero-taf-spec-v0.1.0.yaml
+source_ref: 'ZT-SEC-3'
+name: ZT-SEC-3 — No standing authority for acting agents
+slug: zt-sec-3-no-standing-authority
+description: >-
+  Acting AI agents hold no credentials beyond the action or task they were
+  issued for: credentials are issued after authorisation, scoped to one
+  action class, single-use or short-lived, and never persisted in the agent
+  runtime.
+enforcement: platform-enforced
+domain: security-architecture
+evidence:
+  sources:
+  - kind: published-document
+    reference: https://github.com/Zero-TAF/ztaf-spec/blob/main/docs/zt-normative-trust-clauses-specification-scope.md (ZT-SEC-3)
+  rationale: >-
+    Published normative clause of the Zero-Trust Agent Framework specification
+    v0.1.0; the enforcement value is provisional (candidate-state), subject to
+    canonical-admission review.
+tags:
+- zero-taf
+- agentic-ai
+- least-privilege
+- credential-brokering

@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- **CR-GRD-CAT-07 (submitted)**: Zero-TAF trust-clause candidates — six candidate Guardrail records queued from the Zero-Trust Agent Framework specification v0.1.0 (source bank `zero-taf-spec-v0.1.0.yaml` added; manifest updated). Queue gate CONFORMANT.
+
 ### CR-GRD-CAT-06: Canonical Admission Wave
 
 1196 Guardrail records promoted from the candidate slot to the canonical slot (provenance ladder completed per record; evidence citations preserved; ids untouched). Index: canonical 1196, candidates 0. All gates green.

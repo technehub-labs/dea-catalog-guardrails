@@ -1,0 +1,27 @@
+status: queued
+submitted_by: Emmanuel A. Otchere
+submitted: '2026-11-29'
+source_bank: zero-taf-spec-v0.1.0.yaml
+source_ref: 'ZT-SEC-13'
+name: ZT-SEC-13 — Per-action grade-sufficiency check
+slug: zt-sec-13-grade-sufficiency-check
+description: >-
+  The enforcement point verifies per action that the decision class's
+  required assurance grade is covered by the grade the running deployment
+  evidences, and refuses any action whose requirement exceeds the evidence —
+  claimed authority above evidenced assurance is refused at runtime.
+enforcement: automated-block
+domain: security-architecture
+evidence:
+  sources:
+  - kind: published-document
+    reference: https://github.com/Zero-TAF/ztaf-spec/blob/main/docs/zt-tough-grades-specification-scope.md (grade-sufficiency rule, section 3)
+  rationale: >-
+    Published normative rule of the Zero-Trust Agent Framework specification
+    v0.1.0; the enforcement value is provisional (candidate-state), subject to
+    canonical-admission review.
+tags:
+- zero-taf
+- agentic-ai
+- assurance
+- grade-sufficiency
